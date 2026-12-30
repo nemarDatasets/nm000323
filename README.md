@@ -124,7 +124,7 @@ Documentation
 -------------
   Description: EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy
   DOI: 10.1093/gigascience/giz002
-  License: GPL-3.0
+  License: CC0-1.0
   Investigators: Min-Ho Lee, O-Yeon Kwon, Yong-Jeong Kim, Hong-Kyung Kim, Young-Eun Lee, John Williamson, Siamac Fazli, Seong-Whan Lee
   Senior author: Seong-Whan Lee
   Contact: sw.lee@korea.ac.kr; Tel: +82-2-3290-3197; Fax: +82-2-3290-3583
